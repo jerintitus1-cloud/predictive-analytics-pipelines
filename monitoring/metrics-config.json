@@ -1,0 +1,22 @@
+{
+  "monitoring_system": "Prometheus & Grafana",
+  "collection_interval_seconds": 15,
+  "metrics_tracked": [
+    {
+      "metric_name": "api_request_latency_seconds",
+      "alert_threshold": 0.500
+    },
+    {
+      "metric_name": "model_prediction_drift_score",
+      "alert_threshold": 0.05
+    },
+    {
+      "metric_name": "container_memory_usage_bytes",
+      "alert_threshold_percentage": 85.0
+    }
+  ],
+  "logging": {
+    "log_level": "INFO",
+    "output_stream": "stdout"
+  }
+}

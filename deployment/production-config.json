@@ -1,0 +1,19 @@
+{
+  "environment": "production",
+  "cloud_provider": "AWS",
+  "service_type": "ECS-Fargate",
+  "scaling_policies": {
+    "min_replicas": 2,
+    "max_replicas": 5,
+    "cpu_trigger_percentage": 75.0
+  },
+  "resource_limits": {
+    "container_cpu": "0.5vCPU",
+    "container_memory": "1024MB"
+  },
+  "networking": {
+    "port": 8000,
+    "load_balancer": true,
+    "ssl_enabled": true
+  }
+}
